@@ -1,0 +1,55 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# Private keys and certificates
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*_sk
+priv_sk
+keystore/
+signcerts/
+
+# Hyperledger Fabric generated identities
+network/organizations/
+network/tls-certs/
+network/shared/
+network/channel-artifacts/
+fabric-samples/
+
+# Archives and backups
+backups/
+*.tar.gz
+*.tgz
+*.zip
+*.bak
+*.before-tailscale
+
+# Docker generated data
+*.block
+*.tx
+
+# Operating system files
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/

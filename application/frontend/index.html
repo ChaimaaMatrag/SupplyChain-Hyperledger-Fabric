@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyChain Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">⬡ SupplyChain</div>
+        <span class="technology">Hyperledger Fabric</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>SupplyChain Management</h1>
+            <p>Plateforme de traçabilité blockchain</p>
+            <p>Sélectionnez votre espace de travail</p>
+        </section>
+
+        <section class="roles-grid">
+
+            <a href="pages/login.html?role=fournisseur" class="role-card fournisseur">
+                <div class="role-icon">📦</div>
+                <h2>Fournisseur</h2>
+                <span class="msp">Org1MSP</span>
+                <p>Créer et consulter les produits.</p>
+                <span class="access">Accéder à l'espace →</span>
+            </a>
+
+            <a href="pages/login.html?role=transporteur" class="role-card transporteur">
+                <div class="role-icon">🚚</div>
+                <h2>Transporteur</h2>
+                <span class="msp">Org2MSP</span>
+                <p>Gérer et confirmer le transport.</p>
+                <span class="access">Accéder à l'espace →</span>
+            </a>
+
+            <a href="pages/login.html?role=magasin" class="role-card magasin">
+                <div class="role-icon">🏪</div>
+                <h2>Magasin</h2>
+                <span class="msp">Org3MSP</span>
+                <p>Confirmer la réception des produits.</p>
+                <span class="access">Accéder à l'espace →</span>
+            </a>
+
+            <a href="pages/login.html?role=auditeur" class="role-card auditeur">
+                <div class="role-icon">📋</div>
+                <h2>Auditeur</h2>
+                <span class="msp">Org4MSP</span>
+                <p>Vérifier la traçabilité et réaliser les audits.</p>
+                <span class="access">Accéder à l'espace →</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Hyperledger Fabric 2.5.16 |
+        Channel : supplychannel |
+        Chaincode : supplychain
+    </footer>
+
+</body>
+</html>
+

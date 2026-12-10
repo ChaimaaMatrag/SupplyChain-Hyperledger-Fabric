@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyChain - Transporteur</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/api.js?v=2" defer></script>
+    <script src="../js/app.js?v=5" defer></script>
+</head>
+
+<body class="transporteur">
+
+    <header class="navbar">
+        <div class="logo">⬡ SupplyChain</div>
+        <span class="technology">Transporteur | Org2MSP</span>
+    </header>
+
+    <main class="container dashboard">
+
+        <a href="../index.html" class="back-link">
+            ← Retour à l'accueil
+        </a>
+
+        <h1>Espace Transporteur</h1>
+
+        <p class="subtitle">
+            Gestion et suivi du transport des produits
+        </p>
+
+        <div class="demo-notice" id="connectionStatus">
+            Vérification de la connexion blockchain...
+        </div>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>À transporter</p>
+                <h2 id="pendingProducts">—</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>En transport</p>
+                <h2 id="transportProducts">—</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Livrés ou réceptionnés</p>
+                <h2 id="deliveredProducts">—</h2>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>🚚 Accepter une expédition</h2>
+
+            <p class="subtitle">
+                Le produit doit être au statut READY_FOR_SHIPMENT.
+            </p>
+
+            <form id="transportForm">
+
+                <label for="productId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text" id="productId"
+                       placeholder="Exemple : PROD002" required>
+
+                <button type="submit" disabled>
+                    Accepter l'expédition
+                </button>
+
+                <p id="message" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>📍 Actualiser la localisation</h2>
+
+            <p class="subtitle">
+                Le produit doit être en cours de transport.
+            </p>
+
+            <form id="locationForm">
+
+                <label for="locationProductId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text" id="locationProductId"
+                       placeholder="Exemple : PROD002" required>
+
+                <label for="location">
+                    Nouvelle localisation
+                </label>
+
+                <input type="text" id="location"
+                       placeholder="Exemple : El Jadida" required>
+
+                <button type="submit" disabled>
+                    Actualiser la localisation
+                </button>
+
+                <p id="locationMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>✅ Confirmer la livraison</h2>
+
+            <p class="subtitle">
+                Confirmer l'arrivée du produit à destination.
+            </p>
+
+            <form id="deliverForm">
+
+                <label for="deliverProductId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text" id="deliverProductId"
+                       placeholder="Exemple : PROD002" required>
+
+                <button type="submit" disabled>
+                    Confirmer la livraison
+                </button>
+
+                <p id="deliverMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Suivi des produits</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nom</th>
+                            <th>Quantité</th>
+                            <th>Origine</th>
+                            <th>Localisation</th>
+                            <th>Statut</th>
+                            <th>Propriétaire</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productsTable">
+                        <tr>
+                            <td colspan="7">
+                                En attente de connexion...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Hyperledger Fabric | supplychannel | Org2MSP
+    </footer>
+
+</body>
+</html>

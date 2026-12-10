@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | SupplyChain</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/api.js?v=2" defer></script>
+    <script src="../js/login.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">⬡ SupplyChain</div>
+        <span class="technology" id="loginOrganization">
+            Hyperledger Fabric
+        </span>
+    </header>
+
+    <main class="container dashboard">
+
+        <a href="../index.html" class="back-link">
+            ← Retour à l'accueil
+        </a>
+
+        <section class="login-container">
+
+            <div class="panel login-panel">
+
+                <div class="login-icon" id="loginIcon">🔐</div>
+
+                <h1 id="loginTitle">Connexion</h1>
+
+                <p class="subtitle" id="loginSubtitle">
+                    Connectez-vous à votre espace de travail.
+                </p>
+
+                <p class="demo-notice" id="connectionStatus"
+                   role="status">
+                    Vérification du backend...
+                </p>
+
+                <form id="loginForm">
+
+                    <label for="username">Identifiant</label>
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Votre identifiant"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <label for="password">Mot de passe</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Votre mot de passe"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="submit" id="loginButton" disabled>
+                        Se connecter
+                    </button>
+
+                    <p id="loginMessage" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Hyperledger Fabric 2.5.16 |
+        Channel : supplychannel |
+        Chaincode : supplychain
+    </footer>
+
+</body>
+</html>

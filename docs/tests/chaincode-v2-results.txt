@@ -1,0 +1,194 @@
+
+> supplychain-chaincode@2.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: 01 - Creation valide du produit
+ok 1 - 01 - Creation valide du produit
+  ---
+  duration_ms: 5.808491
+  type: 'test'
+  ...
+# Subtest: 02 - Refuser un produit duplique
+ok 2 - 02 - Refuser un produit duplique
+  ---
+  duration_ms: 1.178884
+  type: 'test'
+  ...
+# Subtest: 03 - Refuser une quantite negative
+ok 3 - 03 - Refuser une quantite negative
+  ---
+  duration_ms: 0.496707
+  type: 'test'
+  ...
+# Subtest: 04 - Refuser un champ obligatoire vide
+ok 4 - 04 - Refuser un champ obligatoire vide
+  ---
+  duration_ms: 0.435116
+  type: 'test'
+  ...
+# Subtest: 05 - Modification avant expedition
+ok 5 - 05 - Modification avant expedition
+  ---
+  duration_ms: 1.590455
+  type: 'test'
+  ...
+# Subtest: 06 - Refuser une modification apres preparation
+ok 6 - 06 - Refuser une modification apres preparation
+  ---
+  duration_ms: 1.43588
+  type: 'test'
+  ...
+# Subtest: 07 - Preparation de expedition
+ok 7 - 07 - Preparation de expedition
+  ---
+  duration_ms: 1.252497
+  type: 'test'
+  ...
+# Subtest: 08 - Acceptation par le transporteur
+ok 8 - 08 - Acceptation par le transporteur
+  ---
+  duration_ms: 2.10862
+  type: 'test'
+  ...
+# Subtest: 09 - Refuser un transport sans preparation
+ok 9 - 09 - Refuser un transport sans preparation
+  ---
+  duration_ms: 3.433139
+  type: 'test'
+  ...
+# Subtest: 10 - Mise a jour de localisation
+ok 10 - 10 - Mise a jour de localisation
+  ---
+  duration_ms: 1.701023
+  type: 'test'
+  ...
+# Subtest: 11 - Livraison par le transporteur
+ok 11 - 11 - Livraison par le transporteur
+  ---
+  duration_ms: 0.885529
+  type: 'test'
+  ...
+# Subtest: 12 - Refuser une livraison directe
+ok 12 - 12 - Refuser une livraison directe
+  ---
+  duration_ms: 0.647905
+  type: 'test'
+  ...
+# Subtest: 13 - Reception complete
+ok 13 - 13 - Reception complete
+  ---
+  duration_ms: 1.008117
+  type: 'test'
+  ...
+# Subtest: 14 - Reception partielle
+ok 14 - 14 - Reception partielle
+  ---
+  duration_ms: 0.889304
+  type: 'test'
+  ...
+# Subtest: 15 - Refuser une quantite recue excessive
+ok 15 - 15 - Refuser une quantite recue excessive
+  ---
+  duration_ms: 0.610751
+  type: 'test'
+  ...
+# Subtest: 16 - Refuser une quantite recue negative
+ok 16 - 16 - Refuser une quantite recue negative
+  ---
+  duration_ms: 0.806751
+  type: 'test'
+  ...
+# Subtest: 17 - Refuser une reception avant livraison
+ok 17 - 17 - Refuser une reception avant livraison
+  ---
+  duration_ms: 0.786188
+  type: 'test'
+  ...
+# Subtest: 18 - Audit APPROVED
+ok 18 - 18 - Audit APPROVED
+  ---
+  duration_ms: 1.813676
+  type: 'test'
+  ...
+# Subtest: 19 - Audit REJECTED
+ok 19 - 19 - Audit REJECTED
+  ---
+  duration_ms: 1.299585
+  type: 'test'
+  ...
+# Subtest: 20 - Refuser un statut audit invalide
+ok 20 - 20 - Refuser un statut audit invalide
+  ---
+  duration_ms: 1.931693
+  type: 'test'
+  ...
+# Subtest: 21 - Modification audit autorisee dans V2
+ok 21 - 21 - Modification audit autorisee dans V2
+  ---
+  duration_ms: 1.714632
+  type: 'test'
+  ...
+# Subtest: 22 - Refuser creation par Org2, Org3 et Org4
+ok 22 - 22 - Refuser creation par Org2, Org3 et Org4
+  ---
+  duration_ms: 0.912053
+  type: 'test'
+  ...
+# Subtest: 23 - Refuser preparation par transporteur
+ok 23 - 23 - Refuser preparation par transporteur
+  ---
+  duration_ms: 0.996792
+  type: 'test'
+  ...
+# Subtest: 24 - Refuser livraison par magasin
+ok 24 - 24 - Refuser livraison par magasin
+  ---
+  duration_ms: 0.738702
+  type: 'test'
+  ...
+# Subtest: 25 - Refuser reception par auditeur
+ok 25 - 25 - Refuser reception par auditeur
+  ---
+  duration_ms: 1.409754
+  type: 'test'
+  ...
+# Subtest: 26 - Refuser audit par les autres organisations
+ok 26 - 26 - Refuser audit par les autres organisations
+  ---
+  duration_ms: 1.734501
+  type: 'test'
+  ...
+# Subtest: 27 - Lecture par les quatre organisations
+ok 27 - 27 - Lecture par les quatre organisations
+  ---
+  duration_ms: 0.820162
+  type: 'test'
+  ...
+# Subtest: 28 - Refuser lecture produit inexistant
+ok 28 - 28 - Refuser lecture produit inexistant
+  ---
+  duration_ms: 0.712874
+  type: 'test'
+  ...
+# Subtest: 29 - Liste des produits
+ok 29 - 29 - Liste des produits
+  ---
+  duration_ms: 1.011991
+  type: 'test'
+  ...
+# Subtest: 30 - Historique complet du cycle de vie
+ok 30 - 30 - Historique complet du cycle de vie
+  ---
+  duration_ms: 4.373207
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 414.090096

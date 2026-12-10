@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyChain - Magasin</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/api.js?v=2" defer></script>
+    <script src="../js/app.js?v=5" defer></script>
+</head>
+
+<body class="magasin">
+
+    <header class="navbar">
+        <div class="logo">⬡ SupplyChain</div>
+        <span class="technology">Magasin | Org3MSP</span>
+    </header>
+
+    <main class="container dashboard">
+
+        <a href="../index.html" class="back-link">
+            ← Retour à l'accueil
+        </a>
+
+        <h1>Espace Magasin</h1>
+
+        <p class="subtitle">
+            Gestion et vérification de la réception des produits
+        </p>
+
+        <div class="demo-notice" id="connectionStatus">
+            Vérification de la connexion blockchain...
+        </div>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total produits</p>
+                <h2 id="totalProducts">—</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>En attente de réception</p>
+                <h2 id="pendingProducts">—</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Produits reçus</p>
+                <h2 id="deliveredProducts">—</h2>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>🏪 Confirmer la réception</h2>
+
+            <p class="subtitle">
+                Le produit doit être au statut DELIVERED.
+                Indiquez la quantité réellement réceptionnée.
+            </p>
+
+            <form id="deliveryForm">
+
+                <label for="productId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text" id="productId"
+                       placeholder="Exemple : PROD002"
+                       required>
+
+                <label for="receivedQuantity">
+                    Quantité réceptionnée
+                </label>
+
+                <input type="number"
+                       id="receivedQuantity"
+                       placeholder="Exemple : 10"
+                       min="0"
+                       step="1"
+                       required>
+
+                <button type="submit" disabled>
+                    Confirmer la réception
+                </button>
+
+                <p id="message" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Liste des produits</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nom</th>
+                            <th>Lot</th>
+                            <th>Quantité expédiée</th>
+                            <th>Quantité reçue</th>
+                            <th>Localisation</th>
+                            <th>Statut</th>
+                            <th>Audit</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productsTable">
+                        <tr>
+                            <td colspan="8">
+                                En attente de connexion...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Hyperledger Fabric | supplychannel | Org3MSP
+    </footer>
+
+</body>
+</html>

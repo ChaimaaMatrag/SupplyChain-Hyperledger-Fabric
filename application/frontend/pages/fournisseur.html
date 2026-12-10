@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyChain - Fournisseur</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/api.js?v=2" defer></script>
+    <script src="../js/app.js?v=5" defer></script>
+</head>
+
+<body class="fournisseur">
+
+    <header class="navbar">
+        <div class="logo">⬡ SupplyChain</div>
+        <span class="technology">Fournisseur | Org1MSP</span>
+    </header>
+
+    <main class="container dashboard">
+
+        <a href="../index.html" class="back-link">
+            ← Retour à l'accueil
+        </a>
+
+        <h1>Espace Fournisseur</h1>
+        <p class="subtitle">
+            Gestion des produits et préparation des expéditions
+        </p>
+
+        <div class="demo-notice" id="connectionStatus">
+            Vérification de la connexion blockchain...
+        </div>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total produits</p>
+                <h2 id="totalProducts">—</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>En transport</p>
+                <h2 id="transportProducts">—</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Livrés ou réceptionnés</p>
+                <h2 id="deliveredProducts">—</h2>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>📦 Créer un produit</h2>
+
+            <form id="createProductForm">
+
+                <label for="productId">Identifiant</label>
+                <input type="text" id="productId"
+                       placeholder="Exemple : PROD002" required>
+
+                <label for="productName">Nom du produit</label>
+                <input type="text" id="productName"
+                       placeholder="Nom du produit" required>
+
+                <label for="batchNumber">Numéro de lot</label>
+                <input type="text" id="batchNumber"
+                       placeholder="Exemple : LOT002" required>
+
+                <label for="quantity">Quantité</label>
+                <input type="number" id="quantity"
+                       min="1" step="1" required>
+
+                <label for="origin">Origine</label>
+                <input type="text" id="origin"
+                       placeholder="Exemple : Casablanca" required>
+
+                <button type="submit" disabled>
+                    + Créer le produit
+                </button>
+
+                <p id="message" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>✏️ Modifier un produit</h2>
+
+            <p class="subtitle">
+                Seuls les produits au statut CREATED
+                peuvent être modifiés.
+            </p>
+
+            <form id="updateProductForm">
+
+                <label for="updateProductId">Identifiant</label>
+                <input type="text" id="updateProductId"
+                       placeholder="Exemple : PROD002" required>
+
+                <label for="updateProductName">Nouveau nom</label>
+                <input type="text" id="updateProductName" required>
+
+                <label for="updateBatchNumber">Numéro de lot</label>
+                <input type="text" id="updateBatchNumber" required>
+
+                <label for="updateQuantity">Quantité</label>
+                <input type="number" id="updateQuantity"
+                       min="1" step="1" required>
+
+                <label for="updateOrigin">Origine</label>
+                <input type="text" id="updateOrigin" required>
+
+                <button type="submit" disabled>
+                    Modifier le produit
+                </button>
+
+                <p id="updateMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>🚚 Préparer une expédition</h2>
+
+            <form id="prepareShipmentForm">
+
+                <label for="shipmentProductId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text" id="shipmentProductId"
+                       placeholder="Exemple : PROD002" required>
+
+                <button type="submit" disabled>
+                    Préparer l'expédition
+                </button>
+
+                <p id="shipmentMessage" role="status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Liste des produits</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nom</th>
+                            <th>Lot</th>
+                            <th>Quantité</th>
+                            <th>Origine</th>
+                            <th>Statut</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productsTable">
+                        <tr>
+                            <td colspan="6">
+                                En attente de connexion...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Hyperledger Fabric | supplychannel | Org1MSP
+    </footer>
+
+</body>
+</html>

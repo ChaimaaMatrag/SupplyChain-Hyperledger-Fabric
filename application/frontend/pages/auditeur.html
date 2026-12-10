@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyChain - Auditeur</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="auditeur">
+
+    <header class="navbar">
+        <div class="logo">⬡ SupplyChain</div>
+        <span class="technology">Auditeur | Org4MSP</span>
+    </header>
+
+    <main class="container dashboard">
+
+        <a href="../index.html" class="back-link">
+            ← Retour à l'accueil
+        </a>
+
+        <h1>Espace Auditeur</h1>
+
+        <p class="subtitle">
+            Contrôle de la conformité et de la traçabilité blockchain
+        </p>
+
+        <div class="demo-notice" id="connectionStatus">
+            Mode démonstration — données simulées
+        </div>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total produits</p>
+                <h2 id="totalProducts">3</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Audits en attente</p>
+                <h2 id="pendingAudits">1</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Audits approuvés</p>
+                <h2 id="approvedAudits">1</h2>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Liste des produits</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nom</th>
+                            <th>Quantité</th>
+                            <th>Statut</th>
+                            <th>Audit</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productsTable">
+                        <tr>
+                            <td>PROD001</td>
+                            <td>Lenovo ThinkPad</td>
+                            <td>10</td>
+                            <td>RECEIVED</td>
+                            <td>APPROVED</td>
+                        </tr>
+                        <tr>
+                            <td>PROD002</td>
+                            <td>Écran</td>
+                            <td>20</td>
+                            <td>RECEIVED</td>
+                            <td>PENDING</td>
+                        </tr>
+                        <tr>
+                            <td>PROD003</td>
+                            <td>Clavier</td>
+                            <td>15</td>
+                            <td>IN_TRANSIT</td>
+                            <td>PENDING</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>🔍 Consulter un produit</h2>
+
+            <form id="searchForm">
+
+                <label for="searchProductId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text"
+                       id="searchProductId"
+                       placeholder="Exemple : PROD001"
+                       required>
+
+                <button type="submit" disabled>
+                    Consulter le produit
+                </button>
+
+                <p id="searchMessage" role="status">
+                    Fonction disponible après intégration API.
+                </p>
+
+            </form>
+
+            <div id="productDetails" hidden>
+                <div class="table-wrapper">
+                    <table>
+                        <tbody id="productDetailsTable"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>📜 Historique blockchain</h2>
+
+            <form id="historyForm">
+
+                <label for="historyProductId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text"
+                       id="historyProductId"
+                       placeholder="Exemple : PROD001"
+                       required>
+
+                <button type="submit" disabled>
+                    Afficher l'historique
+                </button>
+
+                <p id="historyMessage" role="status">
+                    Fonction disponible après intégration API.
+                </p>
+
+            </form>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Statut</th>
+                            <th>Propriétaire</th>
+                            <th>Localisation</th>
+                            <th>Audit</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyTable">
+                        <tr>
+                            <td colspan="5">
+                                Aucun historique chargé.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>⚖ Soumettre un audit</h2>
+
+            <form id="auditForm">
+
+                <label for="auditProductId">
+                    Identifiant du produit
+                </label>
+
+                <input type="text"
+                       id="auditProductId"
+                       placeholder="Exemple : PROD002"
+                       required>
+
+                <label for="auditStatus">
+                    Décision d'audit
+                </label>
+
+                <select id="auditStatus" required>
+                    <option value="">
+                        Choisir une décision
+                    </option>
+                    <option value="APPROVED">
+                        APPROVED — Conforme
+                    </option>
+                    <option value="REJECTED">
+                        REJECTED — Non conforme
+                    </option>
+                </select>
+
+                <label for="auditNote">
+                    Commentaire d'audit
+                </label>
+
+                <textarea id="auditNote"
+                          placeholder="Résultat du contrôle de traçabilité..."
+                          required></textarea>
+
+                <button type="submit" disabled>
+                    Soumettre l'audit
+                </button>
+
+                <p id="auditMessage" role="status">
+                    Fonction disponible après intégration API.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Hyperledger Fabric | supplychannel | Org4MSP
+    </footer>
+
+    <script src="../js/api.js?v=2" defer></script>
+    <script src="../js/app.js?v=5" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+
+> supplychain-backend@2.0.0 test
+> node --test tests/api.test.js
+
+TAP version 13
+# ◇ injected env (7) from .env
+# Subtest: 01 - Serveur accessible
+ok 1 - 01 - Serveur accessible
+  ---
+  duration_ms: 51.377398
+  type: 'test'
+  ...
+# Subtest: 02 - Health check
+ok 2 - 02 - Health check
+  ---
+  duration_ms: 11.090331
+  type: 'test'
+  ...
+# Subtest: 03 - Route inconnue
+ok 3 - 03 - Route inconnue
+  ---
+  duration_ms: 7.516946
+  type: 'test'
+  ...
+# Subtest: 04 - Connexion valide
+ok 4 - 04 - Connexion valide
+  ---
+  duration_ms: 24.499607
+  type: 'test'
+  ...
+# Subtest: 05 - Mot de passe incorrect
+ok 5 - 05 - Mot de passe incorrect
+  ---
+  duration_ms: 12.324549
+  type: 'test'
+  ...
+# Subtest: 06 - Token absent
+ok 6 - 06 - Token absent
+  ---
+  duration_ms: 10.881176
+  type: 'test'
+  ...
+# Subtest: 07 - Token invalide
+ok 7 - 07 - Token invalide
+  ---
+  duration_ms: 10.666323
+  type: 'test'
+  ...
+# Subtest: 08 - Token expire
+ok 8 - 08 - Token expire
+  ---
+  duration_ms: 13.446787
+  type: 'test'
+  ...
+# Subtest: Autorisation - createProduct
+ok 9 - Autorisation - createProduct
+  ---
+  duration_ms: 19.544696
+  type: 'test'
+  ...
+# Subtest: Interdiction - createProduct
+ok 10 - Interdiction - createProduct
+  ---
+  duration_ms: 27.835328
+  type: 'test'
+  ...
+# Subtest: Autorisation - updateProduct
+ok 11 - Autorisation - updateProduct
+  ---
+  duration_ms: 9.302514
+  type: 'test'
+  ...
+# Subtest: Interdiction - updateProduct
+ok 12 - Interdiction - updateProduct
+  ---
+  duration_ms: 22.586995
+  type: 'test'
+  ...
+# Subtest: Autorisation - prepareShipment
+ok 13 - Autorisation - prepareShipment
+  ---
+  duration_ms: 7.827851
+  type: 'test'
+  ...
+# Subtest: Interdiction - prepareShipment
+ok 14 - Interdiction - prepareShipment
+  ---
+  duration_ms: 23.858029
+  type: 'test'
+  ...
+# Subtest: Autorisation - acceptShipment
+ok 15 - Autorisation - acceptShipment
+  ---
+  duration_ms: 15.776489
+  type: 'test'
+  ...
+# Subtest: Interdiction - acceptShipment
+ok 16 - Interdiction - acceptShipment
+  ---
+  duration_ms: 18.682605
+  type: 'test'
+  ...
+# Subtest: Autorisation - updateLocation
+ok 17 - Autorisation - updateLocation
+  ---
+  duration_ms: 11.878952
+  type: 'test'
+  ...
+# Subtest: Interdiction - updateLocation
+ok 18 - Interdiction - updateLocation
+  ---
+  duration_ms: 28.141862
+  type: 'test'
+  ...
+# Subtest: Autorisation - markDelivered
+ok 19 - Autorisation - markDelivered
+  ---
+  duration_ms: 8.006348
+  type: 'test'
+  ...
+# Subtest: Interdiction - markDelivered
+ok 20 - Interdiction - markDelivered
+  ---
+  duration_ms: 28.880286
+  type: 'test'
+  ...
+# Subtest: Autorisation - confirmReception
+ok 21 - Autorisation - confirmReception
+  ---
+  duration_ms: 12.685418
+  type: 'test'
+  ...
+# Subtest: Interdiction - confirmReception
+ok 22 - Interdiction - confirmReception
+  ---
+  duration_ms: 27.079819
+  type: 'test'
+  ...
+# Subtest: Autorisation - submitAudit
+ok 23 - Autorisation - submitAudit
+  ---
+  duration_ms: 11.281578
+  type: 'test'
+  ...
+# Subtest: Interdiction - submitAudit
+ok 24 - Interdiction - submitAudit
+  ---
+  duration_ms: 26.719348
+  type: 'test'
+  ...
+# Subtest: Consultation toutes organisations - getAllProducts
+ok 25 - Consultation toutes organisations - getAllProducts
+  ---
+  duration_ms: 40.731724
+  type: 'test'
+  ...
+# Subtest: Consultation toutes organisations - readProduct
+ok 26 - Consultation toutes organisations - readProduct
+  ---
+  duration_ms: 26.403576
+  type: 'test'
+  ...
+# Subtest: Consultation toutes organisations - getProductHistory
+ok 27 - Consultation toutes organisations - getProductHistory
+  ---
+  duration_ms: 31.050859
+  type: 'test'
+  ...
+# Subtest: Produit invalide
+ok 28 - Produit invalide
+  ---
+  duration_ms: 10.332373
+  type: 'test'
+  ...
+# Subtest: Modification invalide
+ok 29 - Modification invalide
+  ---
+  duration_ms: 14.689116
+  type: 'test'
+  ...
+# Subtest: Localisation vide
+ok 30 - Localisation vide
+  ---
+  duration_ms: 7.577141
+  type: 'test'
+  ...
+# Subtest: Quantite recue negative
+ok 31 - Quantite recue negative
+  ---
+  duration_ms: 11.362234
+  type: 'test'
+  ...
+# Subtest: Statut audit invalide
+ok 32 - Statut audit invalide
+  ---
+  duration_ms: 6.670748
+  type: 'test'
+  ...
+# Subtest: Note audit vide
+ok 33 - Note audit vide
+  ---
+  duration_ms: 7.56542
+  type: 'test'
+  ...
+# Subtest: JSON malforme
+ok 34 - JSON malforme
+  ---
+  duration_ms: 6.77872
+  type: 'test'
+  ...
+# Subtest: CORS autorise
+ok 35 - CORS autorise
+  ---
+  duration_ms: 4.589076
+  type: 'test'
+  ...
+# Subtest: CORS origine non autorisee
+ok 36 - CORS origine non autorisee
+  ---
+  duration_ms: 4.614405
+  type: 'test'
+  ...
+# Subtest: Protection Helmet
+ok 37 - Protection Helmet
+  ---
+  duration_ms: 6.736803
+  type: 'test'
+  ...
+# Subtest: Limitation des tentatives de connexion
+ok 38 - Limitation des tentatives de connexion
+  ---
+  duration_ms: 74.424381
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1449.428781

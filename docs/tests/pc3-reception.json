@@ -1,0 +1,16 @@
+{
+  "docType": "product",
+  "id": "PROD001",
+  "name": "Lenovo ThinkPad",
+  "batchNumber": "LOT001",
+  "quantity": 10,
+  "origin": "Casablanca",
+  "status": "RECEIVED",
+  "currentOwner": "Org3MSP",
+  "location": "El Jadida",
+  "receivedQuantity": 10,
+  "auditStatus": "APPROVED",
+  "auditNote": "Audit conforme : tracabilite verifiee, 10 unites expediees et 10 unites receptionnees.",
+  "createdAt": "2026-12-04T00:47:19.072Z",
+  "updatedAt": "2026-12-04T01:24:34.173Z"
+}
